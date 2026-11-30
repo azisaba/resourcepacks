@@ -1,0 +1,41 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"parent": "item/handheld",
+	"textures": {
+		"particle": "items/mahouzin",
+		"layer0": "items/mahouzin"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [65, 0, 0],
+			"translation": [-5.25, -4, 16.5],
+			"scale": [2, 2, 1]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [65, 0, 0],
+			"translation": [-5.25, -4, 16.5],
+			"scale": [2, 2, 1]
+		},
+		"firstperson_righthand": {
+			"rotation": [-27.44, -58.07, -31.42],
+			"scale": [1, 1, 0.5]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-27.44, -58.07, -31.42],
+			"scale": [1, 1, 0.5]
+		},
+		"ground": {
+			"translation": [0, 5, 0]
+		},
+		"head": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, 10.75, 0.5],
+			"scale": [1.5, 1.5, 0.75]
+		},
+		"fixed": {
+			"translation": [0, 0, 34.5],
+			"scale": [2, 2, 1]
+		}
+	}
+}
