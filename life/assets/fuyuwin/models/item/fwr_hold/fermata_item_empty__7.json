@@ -1,28 +1,21 @@
 {
  "parent": "modelengine:fwr_fermata/item_empty/7",
  "display": {
-  "head": {
+  "firstperson_lefthand": {
    "rotation": [
-    -70.75,
-    25.0,
-    -0.0
+    -86.457,
+    -15.445,
+    7.166
    ],
    "translation": [
-    0,
-    6.5,
-    -7.5
-   ]
-  },
-  "thirdperson_righthand": {
-   "translation": [
-    0,
-    2,
-    2
+    -0.01,
+    5.63,
+    0
    ],
-   "rotation": [
-    -0.0,
-    25.0,
-    -0.0
+   "scale": [
+    0.81,
+    0.81,
+    0.81
    ]
   },
   "firstperson_righthand": {
@@ -42,47 +35,6 @@
     0.81
    ]
   },
-  "ground": {
-   "rotation": [
-    -115.7,
-    25.0,
-    -0.0
-   ],
-   "translation": [
-    0,
-    6,
-    0
-   ]
-  },
-  "firstperson_lefthand": {
-   "rotation": [
-    -86.457,
-    -15.445,
-    7.166
-   ],
-   "translation": [
-    -0.01,
-    5.63,
-    0
-   ],
-   "scale": [
-    0.81,
-    0.81,
-    0.81
-   ]
-  },
-  "thirdperson_lefthand": {
-   "translation": [
-    0,
-    2.5,
-    1.75
-   ],
-   "rotation": [
-    -0.0,
-    -25.0,
-    -0.0
-   ]
-  },
   "fixed": {
    "rotation": [
     -118.007,
@@ -100,11 +52,59 @@
     1.5
    ]
   },
+  "ground": {
+   "rotation": [
+    -115.7,
+    25.0,
+    -0.0
+   ],
+   "translation": [
+    0,
+    6,
+    0
+   ]
+  },
   "gui": {
    "rotation": [
     -150.0,
     -70.0,
     -180.0
+   ]
+  },
+  "head": {
+   "rotation": [
+    -70.75,
+    25.0,
+    -0.0
+   ],
+   "translation": [
+    0,
+    6.5,
+    -7.5
+   ]
+  },
+  "thirdperson_lefthand": {
+   "translation": [
+    0,
+    2.5,
+    1.75
+   ],
+   "rotation": [
+    -0.0,
+    -25.0,
+    -0.0
+   ]
+  },
+  "thirdperson_righthand": {
+   "translation": [
+    0,
+    2,
+    2
+   ],
+   "rotation": [
+    -0.0,
+    25.0,
+    -0.0
    ]
   }
  }
