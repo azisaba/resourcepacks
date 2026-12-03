@@ -1,0 +1,435 @@
+{
+  "hand_animation_on_swap": false,
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "b3",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3__1",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3__2",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3__3",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3__4",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3__5",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3__6",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3__7",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_b3__8",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "full",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full__1",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full__2",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full__3",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full__4",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full__5",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full__6",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full__7",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_full__8",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "when": "empty",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty__1",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty__2",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty__3",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty__4",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty__5",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty__6",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty__7",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            },
+            {
+              "type": "minecraft:model",
+              "model": "fuyuwin:item/fwr_hold/fermata_item_empty__8",
+              "tints": [
+                {
+                  "type": "minecraft:custom_model_data",
+                  "index": 0,
+                  "default": 16777215
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:composite",
+      "models": [
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        },
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item__1",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        },
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item__2",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        },
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item__3",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        },
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item__4",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        },
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item__5",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        },
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item__6",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        },
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item__7",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        },
+        {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/fermata_item__8",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
