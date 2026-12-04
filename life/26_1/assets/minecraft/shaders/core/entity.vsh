@@ -22,9 +22,11 @@ in vec3 Normal;
 #ifdef MAYBE_PLAYERDISP
 uniform sampler2D Sampler0;
 #endif
+
 #ifndef NO_OVERLAY
 uniform sampler2D Sampler1;
 #endif
+
 #ifndef EMISSIVE
 uniform sampler2D Sampler2;
 #endif
@@ -48,6 +50,7 @@ out vec4 overlayColor;
 #endif
 
 out vec2 texCoord0;
+
 #ifdef MAYBE_PLAYERDISP
 out vec2 texCoord1;
 out float part;
@@ -74,7 +77,7 @@ vec4(4.0,  4.0,  7.0,  16.0),
 vec4(7.0,  4.0,  11.0, 16.0),
 vec4(11.0, 4.0,  14.0, 16.0),
 vec4(4.0,  0.0,  12.0, 4.0 ), // 4x8x12
-vec4(12.0, 0.0,  20.0, 4.0 ),
+vec4(12.0,  0.0, 20.0, 4.0 ),
 vec4(0.0,  4.0,  4.0,  16.0),
 vec4(4.0,  4.0,  12.0, 16.0),
 vec4(12.0, 4.0,  16.0, 16.0),
@@ -102,6 +105,11 @@ const int[] faceremap = int[](0, 0, 1, 1, 2, 3, 4, 5);
 #endif
 
 void main() {
+    gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
+
+    sphericalVertexDistance = fog_spherical_distance(Position);
+    cylindricalVertexDistance = fog_cylindrical_distance(Position);
+
 #ifdef PER_FACE_LIGHTING
     vec2 light = minecraft_compute_light(Light0_Direction, Light1_Direction, Normal);
     vertexPerFaceColorBack = minecraft_mix_light_separate(-light, Color);
@@ -120,6 +128,12 @@ void main() {
     overlayColor = texelFetch(Sampler1, UV1, 0);
 #endif
 
+    texCoord0 = UV0;
+
+#ifdef APPLY_TEXTURE_MATRIX
+    texCoord0 = (TextureMat * vec4(UV0, 0.0, 1.0)).xy;
+#endif
+
 #ifdef MAYBE_PLAYERDISP
     ivec2 dim = textureSize(Sampler0, 0);
     part = 0.0;
@@ -133,7 +147,9 @@ void main() {
 
         if (partId != 0) {
             partId -= 1;
-            bool slim = partId == 2 || partId == 3;
+            // vec4 samp1 = texture(Sampler0, SLIMCHECK0);
+            // vec4 samp2 = texture(Sampler0, SLIMCHECK1);
+            bool slim = partId == 2 || partId == 3; //samp1.a == 0.0 || (((samp1.r + samp1.g + samp1.b) == 0.0) && ((samp2.r + samp2.g + samp2.b) == 0.0) && samp1.a == 1.0 && samp2.a == 1.0);
             int partIdMod = partId % 7;
             int outerLayer = (gl_VertexID / 24) % 2;
             int vertexId = gl_VertexID % 4;
@@ -228,15 +244,5 @@ void main() {
             return;
         }
     }
-#endif
-
-    gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
-
-    sphericalVertexDistance = fog_spherical_distance(Position);
-    cylindricalVertexDistance = fog_cylindrical_distance(Position);
-
-    texCoord0 = UV0;
-#ifdef APPLY_TEXTURE_MATRIX
-    texCoord0 = (TextureMat * vec4(UV0, 0.0, 1.0)).xy;
 #endif
 }
