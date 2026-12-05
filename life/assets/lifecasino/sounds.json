@@ -207,24 +207,44 @@
   },
   "dm2.lever": {
     "sounds": [
-      "lifecasino:dm2/lever_1"
+      "lifecasino:dm2/lever_1",
+      "lifecasino:dm2/lever_2",
+      "lifecasino:dm2/lever_3"
     ]
   },
   "dm2.stop": {
     "sounds": [
       "lifecasino:dm2/stop_1",
-      "lifecasino:dm2/stop_2"
+      "lifecasino:dm2/stop_2",
+      "lifecasino:dm2/stop_3"
     ]
   },
   "dm2.lock": {
     "sounds": [
       "lifecasino:dm2/lock_1",
-      "lifecasino:dm2/lock_2"
+      "lifecasino:dm2/lock_2",
+      "lifecasino:dm2/lock_3"
     ]
   },
   "dm2.small": {
     "sounds": [
-      "lifecasino:dm2/small_1"
+      "lifecasino:dm2/small_1",
+      "lifecasino:dm2/small_2",
+      "lifecasino:dm2/small_3"
+    ]
+  },
+  "dm2.count": {
+    "sounds": [
+      "lifecasino:dm2/count_1",
+      "lifecasino:dm2/count_2",
+      "lifecasino:dm2/count_3"
+    ]
+  },
+  "dm2.gate_lit": {
+    "sounds": [
+      "lifecasino:dm2/gate_lit_1",
+      "lifecasino:dm2/gate_lit_2",
+      "lifecasino:dm2/gate_lit_3"
     ]
   },
   "dm2.lock_rare": {
@@ -252,11 +272,6 @@
       "lifecasino:dm2/grand_1"
     ]
   },
-  "dm2.gate_lit": {
-    "sounds": [
-      "lifecasino:dm2/gate_lit_1"
-    ]
-  },
   "dm2.gate_open": {
     "sounds": [
       "lifecasino:dm2/gate_open_1"
@@ -265,11 +280,6 @@
   "dm2.gate_fail": {
     "sounds": [
       "lifecasino:dm2/gate_fail_1"
-    ]
-  },
-  "dm2.notice": {
-    "sounds": [
-      "lifecasino:dm2/notice_1"
     ]
   },
   "dm2.freeze": {
@@ -285,11 +295,6 @@
   "dm2.respin": {
     "sounds": [
       "lifecasino:dm2/respin_1"
-    ]
-  },
-  "dm2.count": {
-    "sounds": [
-      "lifecasino:dm2/count_1"
     ]
   }
 }

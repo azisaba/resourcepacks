@@ -1,0 +1,95 @@
+{
+ "textures": {
+  "0": "horolo:items/kitchen/kitchen_tub_t3",
+  "particle": "horolo:items/kitchen/kitchen_tub_t3"
+ },
+ "elements": [
+  {
+   "from": [
+    6.3,
+    14.4,
+    6.6
+   ],
+   "to": [
+    10.7,
+    16.2,
+    10.4
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.75,
+      1.375,
+      7.0,
+      1.5
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      7.0,
+      1.375,
+      7.25,
+      1.5
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      7.25,
+      1.375,
+      7.5,
+      1.5
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      7.5,
+      1.375,
+      7.75,
+      1.5
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      3.125,
+      1.375,
+      3.375,
+      1.625
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      3.375,
+      1.375,
+      3.625,
+      1.625
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -4,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  }
+ }
+}

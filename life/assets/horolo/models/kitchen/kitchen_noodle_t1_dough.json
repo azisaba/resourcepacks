@@ -1,0 +1,95 @@
+{
+ "textures": {
+  "0": "horolo:items/kitchen/kitchen_noodle_t1",
+  "particle": "horolo:items/kitchen/kitchen_noodle_t1"
+ },
+ "elements": [
+  {
+   "from": [
+    2.2,
+    15.9,
+    8.2
+   ],
+   "to": [
+    6.6,
+    17.3,
+    12.2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      9.25,
+      1.3125,
+      9.5,
+      1.375
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      1.3125,
+      9.75,
+      1.375
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      9.75,
+      1.3125,
+      10.0,
+      1.375
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      10.0,
+      1.3125,
+      10.25,
+      1.375
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      11.375,
+      0.0,
+      11.625,
+      0.25
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      11.625,
+      0.0,
+      11.875,
+      0.25
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -4,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  }
+ }
+}

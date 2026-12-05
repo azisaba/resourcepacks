@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "horolo:items/kitchen/kitchen_fryer_t3",
+  "particle": "horolo:items/kitchen/kitchen_fryer_t3"
+ },
+ "elements": [
+  {
+   "from": [
+    1.6,
+    18.3,
+    4.1
+   ],
+   "to": [
+    10.4,
+    18.5,
+    12.9
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.6875,
+      1.6875,
+      9.25,
+      1.75
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "east": {
+     "uv": [
+      9.25,
+      1.6875,
+      9.8125,
+      1.75
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      9.8125,
+      1.6875,
+      10.375,
+      1.75
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      10.375,
+      1.6875,
+      10.9375,
+      1.75
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "up": {
+     "uv": [
+      12.875,
+      0.0,
+      13.4375,
+      0.5625
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      13.4375,
+      0.0,
+      14.0,
+      0.5625
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -4,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  }
+ }
+}

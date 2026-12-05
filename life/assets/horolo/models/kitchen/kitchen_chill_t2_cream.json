@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "horolo:items/kitchen/kitchen_chill_t2",
+  "particle": "horolo:items/kitchen/kitchen_chill_t2"
+ },
+ "elements": [
+  {
+   "from": [
+    4.8,
+    17.5,
+    4.8
+   ],
+   "to": [
+    11.2,
+    17.7,
+    11.2
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.3125,
+      1.3125,
+      0.6875,
+      1.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "east": {
+     "uv": [
+      0.6875,
+      1.3125,
+      1.0625,
+      1.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      1.0625,
+      1.3125,
+      1.4375,
+      1.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      1.4375,
+      1.3125,
+      1.8125,
+      1.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "up": {
+     "uv": [
+      14.625,
+      0.0,
+      15.0,
+      0.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      15.0,
+      0.0,
+      15.375,
+      0.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -4,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "horolo:items/kitchen/kitchen_press_t3",
+  "particle": "horolo:items/kitchen/kitchen_press_t3"
+ },
+ "elements": [
+  {
+   "from": [
+    1.4,
+    15.0,
+    7.4
+   ],
+   "to": [
+    8.6,
+    15.1,
+    13.6
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.5,
+      1.3125,
+      0.9375,
+      1.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "east": {
+     "uv": [
+      0.9375,
+      1.3125,
+      1.3125,
+      1.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      1.3125,
+      1.3125,
+      1.75,
+      1.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      1.75,
+      1.3125,
+      2.125,
+      1.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "up": {
+     "uv": [
+      7.125,
+      0.0,
+      7.5625,
+      0.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      7.5625,
+      0.0,
+      8.0,
+      0.375
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -4,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  }
+ }
+}

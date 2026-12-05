@@ -1,0 +1,101 @@
+{
+ "textures": {
+  "0": "horolo:items/kitchen/kitchen_ramen_t1",
+  "particle": "horolo:items/kitchen/kitchen_ramen_t1"
+ },
+ "elements": [
+  {
+   "from": [
+    8.9,
+    20.25,
+    8.7
+   ],
+   "to": [
+    14.3,
+    20.55,
+    14.1
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      3.625,
+      1.5,
+      3.9375,
+      1.5625
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "east": {
+     "uv": [
+      3.9375,
+      1.5,
+      4.25,
+      1.5625
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "south": {
+     "uv": [
+      4.25,
+      1.5,
+      4.5625,
+      1.5625
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "west": {
+     "uv": [
+      4.5625,
+      1.5,
+      4.875,
+      1.5625
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "up": {
+     "uv": [
+      13.125,
+      0.0,
+      13.4375,
+      0.3125
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    },
+    "down": {
+     "uv": [
+      13.4375,
+      0.0,
+      13.75,
+      0.3125
+     ],
+     "texture": "#0",
+     "tintindex": 0
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -4,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  }
+ }
+}
