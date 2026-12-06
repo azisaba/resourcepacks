@@ -1,9 +1,9 @@
 {
  "textures": {
-  "0": "horolo:items/ingredient/paste_o",
+  "0": "horolo:items/ingredient/pour_jar_o",
   "1": "horolo:items/ingredient/fixed",
-  "2": "horolo:items/ingredient/paste_i",
-  "particle": "horolo:items/ingredient/paste_o"
+  "2": "horolo:items/ingredient/pour_jar_i",
+  "particle": "horolo:items/ingredient/pour_jar_o"
  },
  "elements": [
   {
@@ -124,10 +124,10 @@
     },
     "up": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      2.5,
+      2.5,
+      5.5,
+      5.5
      ],
      "texture": "#2",
      "tintindex": 1

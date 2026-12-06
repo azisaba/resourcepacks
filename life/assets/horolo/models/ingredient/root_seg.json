@@ -1,9 +1,9 @@
 {
  "textures": {
-  "0": "horolo:items/ingredient/root_o",
+  "0": "horolo:items/ingredient/root_seg_o",
   "1": "horolo:items/ingredient/fixed",
-  "2": "horolo:items/ingredient/root_i",
-  "particle": "horolo:items/ingredient/root_o"
+  "2": "horolo:items/ingredient/root_seg_i",
+  "particle": "horolo:items/ingredient/root_seg_o"
  },
  "elements": [
   {
@@ -20,60 +20,60 @@
    "faces": {
     "north": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      16.0,
+      6.4,
+      8.0,
+      8.0
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "south": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      6.4,
+      16.0,
+      8.0
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "east": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      4.8,
+      14.4,
+      3.2,
+      16.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "west": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      3.2,
+      14.4,
+      4.8,
+      16.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "up": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      0.0,
+      3.2,
+      8.0,
+      4.8
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "down": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      12.8,
+      16.0,
+      11.2
      ],
      "texture": "#0",
      "tintindex": 0
@@ -94,60 +94,60 @@
    "faces": {
     "north": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      16.0,
+      6.6,
+      8.0,
+      7.8
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "south": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      6.6,
+      16.0,
+      7.8
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "east": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      5.0,
+      14.6,
+      3.0,
+      15.8
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "west": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      3.0,
+      14.6,
+      5.0,
+      15.8
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "up": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      0.0,
+      3.0,
+      8.0,
+      5.0
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "down": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      13.0,
+      16.0,
+      11.0
      ],
      "texture": "#0",
      "tintindex": 0

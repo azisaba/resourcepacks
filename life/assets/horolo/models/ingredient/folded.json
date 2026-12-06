@@ -1,9 +1,9 @@
 {
  "textures": {
-  "0": "horolo:items/ingredient/paste_o",
+  "0": "horolo:items/ingredient/folded_o",
   "1": "horolo:items/ingredient/fixed",
-  "2": "horolo:items/ingredient/paste_i",
-  "particle": "horolo:items/ingredient/paste_o"
+  "2": "horolo:items/ingredient/folded_i",
+  "particle": "horolo:items/ingredient/folded_o"
  },
  "elements": [
   {
@@ -20,60 +20,60 @@
    "faces": {
     "north": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      16.0,
+      6.5,
+      8.0,
+      8.0
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "south": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      6.5,
+      16.0,
+      8.0
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "east": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      14.5,
+      0.0,
+      16.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "west": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      0.0,
+      14.5,
+      8.0,
+      16.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "up": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      0.0,
+      0.0,
+      8.0,
+      8.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "down": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      16.0,
+      16.0,
+      8.0
      ],
      "texture": "#0",
      "tintindex": 0

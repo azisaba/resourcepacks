@@ -1,9 +1,9 @@
 {
  "textures": {
-  "0": "horolo:items/ingredient/meat_o",
+  "0": "horolo:items/ingredient/meat_seg_o",
   "1": "horolo:items/ingredient/fixed",
-  "2": "horolo:items/ingredient/meat_i",
-  "particle": "horolo:items/ingredient/meat_o"
+  "2": "horolo:items/ingredient/meat_seg_i",
+  "particle": "horolo:items/ingredient/meat_seg_o"
  },
  "elements": [
   {
@@ -20,60 +20,60 @@
    "faces": {
     "north": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      16.0,
+      6.3,
+      8.0,
+      8.0
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "south": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      6.3,
+      16.0,
+      8.0
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "east": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      6.0,
+      14.3,
+      2.0,
+      16.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "west": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      2.0,
+      14.3,
+      6.0,
+      16.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "up": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      0.0,
+      2.0,
+      8.0,
+      6.0
      ],
      "texture": "#0",
      "tintindex": 0
     },
     "down": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      8.0,
+      14.0,
+      16.0,
+      10.0
      ],
      "texture": "#0",
      "tintindex": 0
@@ -94,10 +94,10 @@
    "faces": {
     "north": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      16.0,
+      6.4,
+      8.0,
+      8.0
      ],
      "texture": "#0",
      "tintindex": 0

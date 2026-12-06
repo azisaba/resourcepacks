@@ -1,9 +1,9 @@
 {
  "textures": {
-  "0": "horolo:items/ingredient/powder_o",
+  "0": "horolo:items/ingredient/pour_sack_o",
   "1": "horolo:items/ingredient/fixed",
-  "2": "horolo:items/ingredient/powder_i",
-  "particle": "horolo:items/ingredient/powder_o"
+  "2": "horolo:items/ingredient/pour_sack_i",
+  "particle": "horolo:items/ingredient/pour_sack_o"
  },
  "elements": [
   {
@@ -192,10 +192,10 @@
     },
     "up": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      2.25,
+      2.25,
+      5.75,
+      5.75
      ],
      "texture": "#2",
      "tintindex": 1
@@ -225,60 +225,60 @@
    "faces": {
     "north": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      13.25,
+      2.7,
+      10.75,
+      3.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "south": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      10.75,
+      2.7,
+      13.25,
+      3.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "east": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      5.25,
+      10.7,
+      2.75,
+      11.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "west": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      2.75,
+      10.7,
+      5.25,
+      11.0
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "up": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      2.75,
+      2.75,
+      5.25,
+      5.25
      ],
      "texture": "#2",
      "tintindex": 1
     },
     "down": {
      "uv": [
-      0,
-      0,
-      16,
-      16
+      10.75,
+      13.25,
+      13.25,
+      10.75
      ],
      "texture": "#2",
      "tintindex": 1
