@@ -1,11 +1,29 @@
 name: CI
 
 on:
+  pull_request:
   push:
-    branches: [ main ]
+    branches: [ "**" ]
 
 jobs:
+  validate:
+    if: github.event_name == 'pull_request' || github.ref != 'refs/heads/main'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: リソースパックを検証する
+        run: node scripts/validate_packs.ts
+
   build_and_release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     permissions:
       contents: write
     name: ビルド & リリース
@@ -29,6 +47,14 @@ jobs:
             pack="${dir%/floatingimage}"
             java -jar "$RUNNER_TEMP/FloatingImage.jar" generate --images "$dir" --out "$pack"
           done
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: リソースパックを検証する
+        run: node scripts/validate_packs.ts
 
       - name: リソースパックとして機能するディレクトリを見つける
         run: find . -mindepth 2 -maxdepth 2 -type f -iname pack.mcmeta | parallel echo {//} > pack.txt
