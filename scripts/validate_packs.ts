@@ -16,7 +16,7 @@ function report(path: string, message: string): void {
     const escape = (value: string) =>
       value.replaceAll('%', '%25').replaceAll('\r', '%0D').replaceAll('\n', '%0A');
     const file = escape(location).replaceAll(':', '%3A').replaceAll(',', '%2C');
-    console.log(`::warning file=${file}::${escape(message)}`);
+    console.log(`::warning file=${file}::${escape(`${location}: ${message}`)}`);
   } else {
     console.log(`WARNING ${location}: ${message}`);
   }
