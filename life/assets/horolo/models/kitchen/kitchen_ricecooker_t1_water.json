@@ -1,0 +1,95 @@
+{
+ "textures": {
+  "0": "horolo:items/kitchen/kitchen_ricecooker_t1",
+  "particle": "horolo:items/kitchen/kitchen_ricecooker_t1"
+ },
+ "elements": [
+  {
+   "from": [
+    4.5,
+    16.0,
+    5.5
+   ],
+   "to": [
+    11.5,
+    16.1,
+    12.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.5,
+      1.75,
+      1.9375,
+      1.8125
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      1.9375,
+      1.75,
+      2.375,
+      1.8125
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      2.375,
+      1.75,
+      2.8125,
+      1.8125
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      2.8125,
+      1.75,
+      3.25,
+      1.8125
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      2.375,
+      1.0,
+      2.8125,
+      1.4375
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      2.8125,
+      1.0,
+      3.25,
+      1.4375
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -4,
+    0
+   ],
+   "scale": [
+    0.45,
+    0.45,
+    0.45
+   ]
+  }
+ }
+}
