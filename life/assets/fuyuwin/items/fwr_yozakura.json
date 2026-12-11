@@ -1,0 +1,63 @@
+{
+  "hand_animation_on_swap": false,
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "p1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/yozakura_item_p1",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": "p2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/yozakura_item_p2",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": "p3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/yozakura_item_p3",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "fuyuwin:item/fwr_hold/yozakura_item",
+      "tints": [
+        {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": 16777215
+        }
+      ]
+    }
+  }
+}

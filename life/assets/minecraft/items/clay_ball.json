@@ -1,28 +1,371 @@
 {
-  "model": {
-    "entries": [
-      {
-        "model": {
-          "model": "item/tex_tic_9",
-          "type": "model"
-        },
-        "threshold": 2
-      },
-      {
-        "model": {
-          "model": "item/tex_tic_10",
-          "type": "model"
-        },
-        "threshold": 3
-      }
-    ],
-    "fallback": {
-      "model": "minecraft:item/clay_ball",
-      "type": "model"
+ "model": {
+  "entries": [
+   {
+    "model": {
+     "model": "item/tex_tic_9",
+     "type": "model"
     },
-    "index": 0,
-    "property": "custom_model_data",
-    "scale": 1,
-    "type": "range_dispatch"
-  }
+    "threshold": 2
+   },
+   {
+    "model": {
+     "model": "item/tex_tic_10",
+     "type": "model"
+    },
+    "threshold": 3
+   },
+   {
+    "threshold": 600,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring1_mat"
+    }
+   },
+   {
+    "threshold": 601,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring2_mat"
+    }
+   },
+   {
+    "threshold": 602,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring3_mat"
+    }
+   },
+   {
+    "threshold": 603,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring4_mat"
+    }
+   },
+   {
+    "threshold": 604,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring5_mat"
+    }
+   },
+   {
+    "threshold": 605,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss1_mat"
+    }
+   },
+   {
+    "threshold": 606,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss2_mat"
+    }
+   },
+   {
+    "threshold": 607,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss3_mat"
+    }
+   },
+   {
+    "threshold": 608,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss4_mat"
+    }
+   },
+   {
+    "threshold": 609,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss5_mat"
+    }
+   },
+   {
+    "threshold": 610,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss1_rare"
+    }
+   },
+   {
+    "threshold": 611,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss2_rare"
+    }
+   },
+   {
+    "threshold": 612,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss3_rare"
+    }
+   },
+   {
+    "threshold": 613,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss4_rare"
+    }
+   },
+   {
+    "threshold": 614,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/boss5_rare"
+    }
+   },
+   {
+    "threshold": 615,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring1_drop"
+    }
+   },
+   {
+    "threshold": 616,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring1_drop_rare"
+    }
+   },
+   {
+    "threshold": 617,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring1_chest"
+    }
+   },
+   {
+    "threshold": 618,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring1_chest_rare"
+    }
+   },
+   {
+    "threshold": 619,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring2_drop"
+    }
+   },
+   {
+    "threshold": 620,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring2_drop_rare"
+    }
+   },
+   {
+    "threshold": 621,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring2_chest"
+    }
+   },
+   {
+    "threshold": 622,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring2_chest_rare"
+    }
+   },
+   {
+    "threshold": 623,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring3_drop"
+    }
+   },
+   {
+    "threshold": 624,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring3_drop_rare"
+    }
+   },
+   {
+    "threshold": 625,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring3_chest"
+    }
+   },
+   {
+    "threshold": 626,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring3_chest_rare"
+    }
+   },
+   {
+    "threshold": 627,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring4_drop"
+    }
+   },
+   {
+    "threshold": 628,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring4_drop_rare"
+    }
+   },
+   {
+    "threshold": 629,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring4_chest"
+    }
+   },
+   {
+    "threshold": 630,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring4_chest_rare"
+    }
+   },
+   {
+    "threshold": 631,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring5_drop"
+    }
+   },
+   {
+    "threshold": 632,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring5_drop_rare"
+    }
+   },
+   {
+    "threshold": 633,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring5_chest"
+    }
+   },
+   {
+    "threshold": 634,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring5_chest_rare"
+    }
+   },
+   {
+    "threshold": 635,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/maze_bowl"
+    }
+   },
+   {
+    "threshold": 636,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/raid_core"
+    }
+   },
+   {
+    "threshold": 637,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/nushi_scale_s"
+    }
+   },
+   {
+    "threshold": 638,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/nushi_scale_d"
+    }
+   },
+   {
+    "threshold": 640,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring1_syn_a"
+    }
+   },
+   {
+    "threshold": 641,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring1_syn_b"
+    }
+   },
+   {
+    "threshold": 642,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring2_syn_a"
+    }
+   },
+   {
+    "threshold": 643,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring2_syn_b"
+    }
+   },
+   {
+    "threshold": 644,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring3_syn_a"
+    }
+   },
+   {
+    "threshold": 645,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring3_syn_b"
+    }
+   },
+   {
+    "threshold": 646,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring4_syn_a"
+    }
+   },
+   {
+    "threshold": 647,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring4_syn_b"
+    }
+   },
+   {
+    "threshold": 648,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring5_syn_a"
+    }
+   },
+   {
+    "threshold": 649,
+    "model": {
+     "type": "minecraft:model",
+     "model": "fuyuwin:item/mat/ring5_syn_b"
+    }
+   }
+  ],
+  "fallback": {
+   "model": "minecraft:item/clay_ball",
+   "type": "model"
+  },
+  "index": 0,
+  "property": "custom_model_data",
+  "scale": 1,
+  "type": "range_dispatch"
+ }
 }
