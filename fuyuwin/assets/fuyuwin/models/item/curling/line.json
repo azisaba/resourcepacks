@@ -1,0 +1,67 @@
+{
+ "textures": {
+  "0": "fuyuwin:item/curling/line",
+  "particle": "fuyuwin:item/curling/line"
+ },
+ "elements": [
+  {
+   "from": [
+    0.0,
+    0,
+    7.2
+   ],
+   "to": [
+    16.0,
+    0,
+    8.8
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "gui": {
+   "rotation": [
+    90,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.6,
+    0.6,
+    0.6
+   ]
+  }
+ }
+}

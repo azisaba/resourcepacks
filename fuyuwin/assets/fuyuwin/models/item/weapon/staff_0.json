@@ -1,0 +1,76 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "fuyuwin:item/weapon/staff_0"
+ },
+ "display": {
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    -75,
+    40
+   ],
+   "translation": [
+    1.2156,
+    2.9127,
+    -0.0307
+   ],
+   "scale": [
+    0.74,
+    0.74,
+    0.74
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    75,
+    -40
+   ],
+   "translation": [
+    1.2156,
+    2.9127,
+    -0.0307
+   ],
+   "scale": [
+    0.74,
+    0.74,
+    0.74
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    97
+   ],
+   "translation": [
+    -0.0,
+    1.9237,
+    -2.7216
+   ],
+   "scale": [
+    1.03,
+    1.03,
+    1.03
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -97
+   ],
+   "translation": [
+    -0.0,
+    1.9237,
+    -2.7216
+   ],
+   "scale": [
+    1.03,
+    1.03,
+    1.03
+   ]
+  }
+ }
+}

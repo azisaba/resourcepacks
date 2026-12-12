@@ -1,0 +1,76 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "fuyuwin:item/weapon/gun_3"
+ },
+ "display": {
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    58,
+    -37
+   ],
+   "translation": [
+    2.9908,
+    -0.2445,
+    -3.3279
+   ],
+   "scale": [
+    0.72,
+    0.72,
+    0.72
+   ]
+  },
+  "firstperson_lefthand": {
+   "rotation": [
+    0,
+    -58,
+    37
+   ],
+   "translation": [
+    2.9908,
+    -0.2445,
+    -3.3279
+   ],
+   "scale": [
+    0.72,
+    0.72,
+    0.72
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    0,
+    -90,
+    45
+   ],
+   "translation": [
+    0.0,
+    3.2266,
+    1.2767
+   ],
+   "scale": [
+    0.92,
+    0.92,
+    0.92
+   ]
+  },
+  "thirdperson_lefthand": {
+   "rotation": [
+    0,
+    90,
+    -45
+   ],
+   "translation": [
+    0.0,
+    3.2266,
+    1.2767
+   ],
+   "scale": [
+    0.92,
+    0.92,
+    0.92
+   ]
+  }
+ }
+}
