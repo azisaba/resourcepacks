@@ -1,0 +1,77 @@
+{
+  "hand_animation_on_swap": false,
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "heat1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/hinawa_item_heat1",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": "heat2",
+        "model": {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/hinawa_item_heat2",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": "heat3",
+        "model": {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/hinawa_item_heat3",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      },
+      {
+        "when": "jam",
+        "model": {
+          "type": "minecraft:model",
+          "model": "fuyuwin:item/fwr_hold/hinawa_item_jam",
+          "tints": [
+            {
+              "type": "minecraft:custom_model_data",
+              "index": 0,
+              "default": 16777215
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "fuyuwin:item/fwr_hold/hinawa_item",
+      "tints": [
+        {
+          "type": "minecraft:custom_model_data",
+          "index": 0,
+          "default": 16777215
+        }
+      ]
+    }
+  }
+}
