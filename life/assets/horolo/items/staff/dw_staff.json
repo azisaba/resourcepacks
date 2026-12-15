@@ -1,0 +1,35 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "horolo:staff/dw_staff"
+  },
+  "entries": [
+   {
+    "threshold": 0.5,
+    "model": {
+     "type": "minecraft:model",
+     "model": "horolo:staff/dw_staff_cast0"
+    }
+   },
+   {
+    "threshold": 1.5,
+    "model": {
+     "type": "minecraft:model",
+     "model": "horolo:staff/dw_staff_cast1"
+    }
+   },
+   {
+    "threshold": 2.5,
+    "model": {
+     "type": "minecraft:model",
+     "model": "horolo:staff/dw_staff_cast2"
+    }
+   }
+  ]
+ },
+ "hand_animation_on_swap": false
+}
